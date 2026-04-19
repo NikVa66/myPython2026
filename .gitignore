@@ -1,0 +1,9 @@
+# Python-generate files
+__pycache__/
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
+.idea/
